@@ -1,0 +1,11 @@
+<h2>Products List</h2>
+<button (click)="deleteAllProducts()">Delete All Products</button>
+
+<ul>
+  <li *ngFor="let p of products">
+    <h3>{{ p.title }}</h3>
+    <p>{{ p.description }}</p>
+    <p>Price: {{ p.price }}</p>
+    <button (click)="addToSaveForLater(p)">Add to SaveForLater</button>
+  </li>
+</ul>

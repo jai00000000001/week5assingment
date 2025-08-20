@@ -1,0 +1,16 @@
+<h2>Employee Template Example</h2>
+
+<div *ngIf="employees.length > 0; else noRecords">
+  <ul>
+    <li *ngFor="let emp of employees">
+      {{ emp.code }} - {{ emp.name }}
+    </li>
+  </ul>
+</div>
+
+<ng-template #noRecords>
+  <h1>There are no records</h1>
+</ng-template>
+
+<br>
+<button (click)="addEmployee()">Add Dummy Employee</button>

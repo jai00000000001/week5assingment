@@ -1,0 +1,21 @@
+<div style="margin: 20px;">
+  <h2 style="text-align: center;">Question 5: Employee List from Service</h2>
+
+  <table border="1" width="100%" cellpadding="8" cellspacing="0" style="text-align:center; border-collapse: collapse;">
+    <tr style="background-color: #f0f0f0;">
+      <th>Code</th>
+      <th>Name</th>
+      <th>Gender</th>
+      <th>Annual Salary</th>
+      <th>Date of Birth</th>
+    </tr>
+
+    <tr *ngFor="let emp of employees">
+      <td>{{ emp.code | uppercase }}</td>
+      <td>{{ emp.name }}</td>
+      <td>{{ emp.gender }}</td>
+      <td>{{ emp.annualSalary | currency:'INR' }}</td>
+      <td>{{ emp.dateOfBirth | date:'fullDate' }}</td>
+    </tr>
+  </table>
+</div>

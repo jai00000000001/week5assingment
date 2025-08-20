@@ -1,0 +1,76 @@
+<!-- Question 1 -->
+<div style="text-align:center; margin-top: 30px;">
+  <h2>Question 1: Display Name and Age</h2>
+
+  <label for="name">Enter Name:</label>
+  <input type="text" id="name" [(ngModel)]="name" placeholder="Enter your name">
+
+  <br><br>
+
+  <label for="age">Enter Age:</label>
+  <input type="number" id="age" [(ngModel)]="age" placeholder="Enter your age">
+
+  <br><br>
+
+  <h3>Entered Details:</h3>
+  <p>Name: {{name}}</p>
+  <p>Age: {{age}}</p>
+</div>
+
+<hr>
+
+<!-- Question 2 -->
+<app-question2></app-question2>
+
+<hr>
+
+<!-- ✅ Question 3 -->
+<app-question3></app-question3>
+
+<!-- ✅ Question 4 -->
+<app-question4></app-question4>
+
+<!-- ✅ Question 5 -->
+<app-emp-list></app-emp-list>
+
+<h1>Angular Questions</h1>
+
+<app-question2></app-question2>
+<app-question3></app-question3>
+<app-question4></app-question4>
+<app-emp-list></app-emp-list>
+<app-emp-add></app-emp-add>
+
+<h1>Angular Questions</h1>
+
+<app-question2></app-question2>
+<app-question3></app-question3>
+<app-question4></app-question4>
+<app-emp-list></app-emp-list>
+<app-emp-add></app-emp-add>
+<app-emp-template></app-emp-template>
+
+<h1>Angular Questions</h1>
+
+<!-- Parent to Child Data Binding -->
+<app-child [name]="parentName"></app-child>
+
+<input type="text" [(ngModel)]="name" />
+<input type="number" [(ngModel)]="age" />
+<p>Name: {{name}}</p>
+<p>Age: {{age}}</p>
+
+
+<app-products></app-products>
+<hr>
+<app-saveforlater></app-saveforlater>
+
+
+<h1>Product Management</h1>
+
+<app-products></app-products>
+<hr>
+<app-saveforlater></app-saveforlater>
+
+
+

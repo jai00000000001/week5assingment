@@ -1,0 +1,8 @@
+<h2>Save For Later</h2>
+<ul>
+  <li *ngFor="let s of saveforlater">
+    <img [src]="s.thumbnail" width="100">
+    <strong>{{s.title}}</strong> - ${{s.price}} <br>
+    {{s.description}}
+  </li>
+</ul>
